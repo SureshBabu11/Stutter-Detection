@@ -7,4 +7,4 @@
 | Power BI | Visualization | Pending |
 
 
-[Display Text](file:///C:/Users/Admin/Desktop/Silver%20Membership/MP%20anitha%20ML/LoanLab.html)
+[Display Text]((https://chatgpt.com/c/6b33a8e0-718c-83ee-b161-9dc632c7302a))
